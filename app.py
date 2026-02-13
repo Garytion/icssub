@@ -5,7 +5,7 @@ import io
 import zipfile
 
 st.set_page_config(page_title="Excel 自动填充工具", layout="centered")
-st.title("📂 报关单证自动生成工具")
+st.title("📂 ICS2 数据自动填充工具")
 
 # 文件上传
 source_file = st.file_uploader("1. 上传 containerinformation (源文件)", type=["xlsx"])
@@ -84,4 +84,5 @@ if source_file and template_file:
         except Exception as e:
             st.error(f"⚠️ 处理出错: {str(e)}")
 else:
+
     st.info("💡 请在上方上传两个 Excel 文件后开始。")
